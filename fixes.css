@@ -1,5 +1,78 @@
 /* 1NUR GROUP - düzeltmeler (index.html'deki <style>'dan SONRA yüklenmeli) */
 
+/* Marka renkleri ve kart stilleri: sektör alt sayfalarında Tailwind tema ayarı yok. */
+.bg-brand-navyDark { background-color: #090b0e; }
+.text-brand-gold { color: #79A8B2; }
+.text-brand-navyDark { color: #090b0e; }
+.border-brand-gold { border-color: #79A8B2; }
+.glass-card {
+  background: rgba(16, 23, 27, 0.76);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+}
+body.sector-page {
+  background-image: linear-gradient(180deg, var(--sector-overlay-top, rgba(9, 11, 14, 0.78)), var(--sector-overlay-bottom, rgba(9, 11, 14, 0.9))), var(--sector-image);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+body.sector-software {
+  --sector-image: url("https://images.unsplash.com/photo-1555066931-4365d14bab8c?q=80&w=2070&auto=format&fit=crop"),
+    url("https://images.unsplash.com/photo-1756913455652-93619ad3bd82?q=80&w=2070&auto=format&fit=crop"),
+    url("https://images.unsplash.com/photo-1774008932211-ca2ae65238c9?q=80&w=2070&auto=format&fit=crop");
+  --sector-overlay-top: rgba(9, 11, 14, 0.5);
+  --sector-overlay-bottom: rgba(9, 11, 14, 0.76);
+  background-size: cover, 33.333% 100%, 33.333% 100%, 33.333% 100%;
+  background-position: center, left center, center center, right center;
+}
+body.sector-automotive {
+  --sector-image: url("otomotiv-arka-plan-brt.jpg");
+  --sector-overlay-top: rgba(9, 11, 14, 0.5);
+  --sector-overlay-bottom: rgba(9, 11, 14, 0.78);
+  background-position: center top;
+}
+body.sector-agriculture {
+  --sector-image: url("https://images.unsplash.com/photo-1781292968689-15be06a56cd7?q=80&w=2070&auto=format&fit=crop"),
+    url("https://images.unsplash.com/photo-1755544041103-0431eddad076?q=80&w=2070&auto=format&fit=crop");
+  --sector-overlay-top: rgba(9, 11, 14, 0.48);
+  --sector-overlay-bottom: rgba(9, 11, 14, 0.76);
+  background-size: cover, 50% 100%, 50% 100%;
+  background-position: center, left center, right center;
+}
+body.sector-energy {
+  --sector-image: url("1nur-petrol-istasyonu.png"),
+    url("https://images.unsplash.com/photo-1745748420819-dd57cb012cf9?q=80&w=2070&auto=format&fit=crop");
+  --sector-overlay-top: rgba(9, 11, 14, 0.5);
+  --sector-overlay-bottom: rgba(9, 11, 14, 0.76);
+  background-size: cover, 50% 100%, 50% 100%;
+  background-position: center, left center, right center;
+}
+body.sector-logistics {
+  --sector-image: url("https://images.unsplash.com/photo-1720127601642-7c3a7ba88f5f?q=80&w=2070&auto=format&fit=crop"),
+    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop");
+  --sector-overlay-top: rgba(9, 11, 14, 0.5);
+  --sector-overlay-bottom: rgba(9, 11, 14, 0.76);
+  background-size: cover, 50% 100%, 50% 100%;
+  background-position: center, left center, right center;
+}
+body.sector-hospitality { --sector-image: url("otel-karma-yasam-projesi.jpeg"); }
+
+@media (max-width: 700px) {
+  body.sector-software {
+    background-size: cover, 100% 33.333%, 100% 33.333%, 100% 33.333%;
+    background-position: center, center top, center center, center bottom;
+  }
+  body.sector-agriculture,
+  body.sector-energy,
+  body.sector-logistics {
+    background-size: cover, 100% 50%, 100% 50%;
+    background-position: center, center top, center bottom;
+  }
+}
+.gold-gradient-bg { background: linear-gradient(135deg, #9DBCC2 0%, #477987 55%, #315D68 100%); }
+
 /* Sticky header bölüm başlıklarını örtmesin */
 section[id] { scroll-margin-top: 6.5rem; }
 
@@ -21,12 +94,12 @@ html body .text-slate-600 { color: #94a3b8; }
 /* Klavye odağı görünür olsun */
 a:focus-visible, button:focus-visible, input:focus-visible,
 select:focus-visible, textarea:focus-visible {
-  outline: 2px solid #D4AF37;
+  outline: 2px solid #9DBCC2;
   outline-offset: 3px;
 }
 
 /* Scroll-spy aktif menü öğesi */
-header nav a.nav-active { color: #D4AF37; }
+header nav a.nav-active { color: #9DBCC2; }
 
 /* Modal */
 #sectorModal { z-index: 70; }
@@ -35,9 +108,9 @@ body.modal-open { overflow: hidden; }
 /* Gönderim sırasında buton */
 #contactForm button[type="submit"][disabled] { opacity: 0.6; cursor: wait; }
 
-.wizard-step.active { color: #D4AF37; font-weight: 700; }
+.wizard-step.active { color: #9DBCC2; font-weight: 700; }
 .wizard-option { display: flex; align-items: center; gap: 0.65rem; padding: 0.85rem 1rem; border: 1px solid rgba(255,255,255,.1); border-radius: .75rem; color: #cbd5e1; cursor: pointer; }
-.wizard-option:has(input:checked) { border-color: #D4AF37; color: #fff; background: rgba(212,175,55,.08); }
+.wizard-option:has(input:checked) { border-color: #79A8B2; color: #fff; background: rgba(71,121,135,.16); }
 body.light-theme { background: #f8fafc; color: #1e293b; }
 body.light-theme .bg-brand-navyDark, body.light-theme .bg-brand-navy, body.light-theme .bg-black\/95 { background-color: #f8fafc !important; }
 body.light-theme .text-white { color: #172033 !important; }
@@ -48,8 +121,112 @@ body.light-theme .bg-brand-navy\/60, body.light-theme .bg-brand-navy\/50, body.l
 
 /* Hareket azaltma tercihi: tüm sürekli animasyonları kapat */
 @media (prefers-reduced-motion: reduce) {
-  .animate-kenburns, .flow-dash, .hero-kicker, .showcase-image,
+  .animate-kenburns, .hero-kicker, .brand-cover-image,
   .animate-pulse, .animate-bounce { animation: none !important; }
   .reveal { transition: none; opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Petrol mavisi, sedef ve mat siyah kurumsal renk paleti */
+html body { background-color: #090b0e; }
+.bg-brand-navy { background-color: #0c1014; }
+.bg-brand-navyDark { background-color: #090b0e; }
+.bg-brand-card { background-color: #10171b; }
+.border-brand-border { border-color: #26363b; }
+.text-brand-gold { color: #79a8b2; }
+.border-brand-gold { border-color: #79a8b2; }
+.gold-gradient-text {
+  background: linear-gradient(135deg, #dce7e8 0%, #79a8b2 52%, #477987 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.gold-gradient-bg { background: linear-gradient(135deg, #9dbcc2 0%, #477987 55%, #315d68 100%); }
+.glass-card { background-color: rgba(16, 23, 27, 0.76); }
+.glass-nav { background-color: rgba(9, 11, 14, 0.84); }
+.glass-nav.scrolled { background-color: rgba(9, 11, 14, 0.94); }
+.sector-page-link { position: relative; z-index: 2; display: flex; align-items: center; justify-content: center; text-decoration: none; }
+.sector-reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+.hero-grid {
+  background-image: linear-gradient(rgba(121, 168, 178, 0.08) 1px, transparent 1px), linear-gradient(90deg, rgba(121, 168, 178, 0.08) 1px, transparent 1px);
+}
+.hero-watermark { color: rgba(121, 168, 178, 0.08); }
+.metric-strip {
+  background: linear-gradient(135deg, rgba(71, 121, 135, 0.18), rgba(16, 23, 27, 0.78));
+  border-color: rgba(121, 168, 178, 0.2);
+}
+.brand-cover { isolation: isolate; background: #090b0e; }
+.brand-cover-image {
+  z-index: -2;
+  object-position: center 54%;
+  animation: brand-cover-drift 30s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.brand-cover-shade {
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(9, 11, 14, 0.65), rgba(9, 11, 14, 0.2) 58%, rgba(9, 11, 14, 0.08)), linear-gradient(0deg, #090b0e, transparent 34%, rgba(9, 11, 14, 0.18));
+}
+.brand-cover-kicker { color: #b9d0d2; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.28em; margin-bottom: 1.15rem; }
+.brand-cover-tagline { color: #dce7e8; font: 500 clamp(1.05rem, 2vw, 1.4rem)/1.5 "Space Grotesk", sans-serif; letter-spacing: 0.12em; text-shadow: 0 0 18px rgba(121, 168, 178, 0.25); }
+@keyframes brand-cover-drift {
+  from { transform: scale(1.02) translateX(0); }
+  to { transform: scale(1.08) translateX(-0.4%); }
+}
+.hero-panel { border-color: rgba(121, 168, 178, 0.22); }
+.hero-brand-title {
+  margin-bottom: 1.25rem;
+  color: #e8f0f1;
+  font: 800 clamp(2.15rem, 4.5vw, 3.75rem)/1 "Space Grotesk", sans-serif;
+  letter-spacing: 0.13em;
+  text-shadow: 0 0 8px rgba(121, 168, 178, 0.75), 0 0 24px rgba(71, 121, 135, 0.55), 0 0 48px rgba(49, 93, 104, 0.42);
+}
+.hero-brand-title span { color: #b9d0d2; }
+.custom-glow { box-shadow: 0 0 35px -5px rgba(71, 121, 135, 0.3); }
+.custom-glow:hover { box-shadow: 0 0 50px rgba(121, 168, 178, 0.4); }
+.flare-sweep { background: linear-gradient(90deg, transparent, rgba(121, 168, 178, 0.42), transparent); }
+.hero-kicker { animation-name: heroKickerPetrol; }
+@keyframes heroKickerPetrol {
+  0%, 100% { box-shadow: 0 0 0 rgba(121, 168, 178, 0); }
+  50% { box-shadow: 0 0 24px rgba(121, 168, 178, 0.2); }
+}
+.logo-live img { filter: drop-shadow(0 4px 12px rgba(121, 168, 178, 0.28)); }
+.logo-live:before { border-color: rgba(121, 168, 178, 0.35); }
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, textarea:focus-visible { outline-color: #9dbcc2; }
+header nav a.nav-active { color: #9dbcc2; }
+.wizard-step.active { color: #9dbcc2; }
+.wizard-option:has(input:checked) { border-color: #79a8b2; background: rgba(71, 121, 135, 0.16); }
+
+html body [class*="text-blue-"],
+html body [class*="text-emerald-"],
+html body [class*="text-amber-"],
+html body [class*="text-rose-"],
+html body [class*="text-cyan-"],
+html body [class*="text-violet-"] { color: #9dbcc2 !important; }
+html body [class*="bg-blue-"],
+html body [class*="bg-emerald-"],
+html body [class*="bg-amber-"],
+html body [class*="bg-rose-"],
+html body [class*="bg-cyan-"],
+html body [class*="bg-violet-"] { background-color: rgba(71, 121, 135, 0.2) !important; }
+html body [class*="border-blue-"],
+html body [class*="border-emerald-"],
+html body [class*="border-amber-"],
+html body [class*="border-rose-"],
+html body [class*="border-cyan-"],
+html body [class*="border-violet-"] { border-color: rgba(121, 168, 178, 0.32) !important; }
+html body [class*="hover:bg-blue-"]:hover,
+html body [class*="hover:bg-emerald-"]:hover,
+html body [class*="hover:bg-amber-"]:hover,
+html body [class*="hover:bg-rose-"]:hover,
+html body [class*="hover:bg-cyan-"]:hover,
+html body [class*="hover:bg-violet-"]:hover { background-color: #477987 !important; }
+html body [class*="hover:text-blue-"]:hover,
+html body [class*="hover:text-emerald-"]:hover,
+html body [class*="hover:text-amber-"]:hover,
+html body [class*="hover:text-rose-"]:hover,
+html body [class*="hover:text-cyan-"]:hover,
+html body [class*="hover:text-violet-"]:hover { color: #f5f4f0 !important; }
+html body [class*="from-blue-"],
+html body [class*="from-amber-"] { --tw-gradient-from: #315d68 var(--tw-gradient-from-position) !important; }
+html body [class*="to-slate-950"] { --tw-gradient-to: #090b0e var(--tw-gradient-to-position) !important; }

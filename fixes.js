@@ -53,9 +53,9 @@
     if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) window.closeSectorModal();
   });
 
-  /* ---------- 2. SAYAÇ DÜZELTMESİ (4 -> 5 sektör) ---------- */
+  /* ---------- 2. SAYAÇ DÜZELTMESİ (4 -> 6 sektör) ---------- */
   var sectorCounter = document.querySelector('#stats-container .counter[data-target="4"]');
-  if (sectorCounter) sectorCounter.setAttribute('data-target', '5');
+  if (sectorCounter) sectorCounter.setAttribute('data-target', '6');
 
   /* ---------- 3. DOĞRULANMAMIŞ METRİKLER: "hedef" olarak etiketle ---------- */
   var statsTitle = document.querySelector('#stats-container h3');
@@ -132,7 +132,7 @@ if (ekipIntro) ekipIntro.textContent = 'Stratejik yönetim ve operasyon yapımı
   if (heroText) heroText.setAttribute('aria-live', 'polite');
 
   function updateTabsAria(index) {
-    for (var i = 0; i < 5; i++) {
+    for (var i = 0; i < heroSlidesData.length; i++) {
       var tab = document.getElementById('tab-' + i);
       if (tab) tab.setAttribute('aria-pressed', i === index ? 'true' : 'false');
     }
