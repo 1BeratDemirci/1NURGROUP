@@ -284,7 +284,7 @@
     <div class="nav-shell max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between transition-[height] duration-300">
       
       <!-- LOGO -->
-      <a href="#" class="flex items-center group h-full py-2" aria-label="1NUR GROUP ana sayfa">
+      <a href="#anasayfa" class="flex items-center group h-full py-2" aria-label="1NUR GROUP ana sayfa">
         <span class="logo-live">
           <img src="1nur-group-horizontal.jpeg" alt="1NUR GROUP logosu" class="h-auto w-[170px] max-h-20 object-contain drop-shadow-[0_4px_12px_rgba(121,168,178,0.28)] rounded-md">
         </span>
@@ -294,6 +294,7 @@
       <nav class="hidden lg:flex items-center gap-5 text-sm font-medium">
         <a href="#anasayfa" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Ana Sayfa</a>
         <a href="#hakkimizda" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Hakkımızda</a>
+        <a href="#baskan" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Yönetim</a>
         <a href="#sektorler" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Faaliyet Alanları</a>
         <a href="#projeler" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Projelerimiz</a>
         <a href="#blog" class="text-slate-300 hover:text-brand-gold hover:-translate-y-0.5 transition-all">Haberler</a>
@@ -313,6 +314,7 @@
     <div id="mobile-menu" class="hidden lg:hidden px-6 pt-4 pb-8 border-t border-white/10 bg-brand-navyDark/98 space-y-4 shadow-2xl">
       <a href="#anasayfa" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Ana Sayfa</a>
       <a href="#hakkimizda" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Hakkımızda</a>
+      <a href="#baskan" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Yönetim</a>
       <a href="#sektorler" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Faaliyet Alanları</a>
       <a href="#projeler" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Projelerimiz</a>
       <a href="#blog" onclick="toggleMobileMenu()" class="block text-slate-300 hover:text-brand-gold py-2">Haberler</a>
@@ -618,7 +620,7 @@
   </section>
 
   <!-- YÖNETİM GRUBU: RAFET AKBAŞ, BERAT DEMİRCİ & BİRNUR DEMİRCİ -->
-  <section id="baskan" class="py-24 relative overflow-hidden">
+  <section id="baskan" class="scroll-mt-28 py-24 relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 reveal">
       <div class="text-center max-w-3xl mx-auto mb-12">
         <span class="text-xs uppercase font-bold tracking-widest text-brand-gold font-mono">Yönetim grubu</span>
@@ -1488,13 +1490,13 @@
       const translations = {
         en: {
           title: '1NUR GROUP | Technology, Engineering and Sector Solutions | Ankara',
-          nav: ['Home', 'About Us', 'Management', 'Team', 'Sectors', 'Projects', 'FAQ', 'Contact'],
-          mobile: ['Home', 'About Us', 'Management (Rafet, Berat & Birnur)', 'Team', 'Sectors', 'Projects', 'Careers', 'Our Centers']
+          nav: ['Home', 'About Us', 'Management', 'Sectors', 'Projects', 'News', 'Careers', 'Contact'],
+          mobile: ['Home', 'About Us', 'Management', 'Sectors', 'Projects', 'News', 'Careers', 'Contact']
         },
         tr: {
           title: '1NUR GROUP | Teknoloji, Mühendislik ve Sektörel Çözümler | Ankara',
-          nav: ['Ana Sayfa', 'Hakkımızda', 'Yönetim', 'Ekip', 'Sektörler', 'Projeler', 'SSS', 'İletişime Geç'],
-          mobile: ['Ana Sayfa', 'Hakkımızda', 'Yönetim (Rafet, Berat & Birnur)', 'Ekip', 'Sektörler', 'Projeler', 'Kariyer', 'Merkezlerimiz']
+          nav: ['Ana Sayfa', 'Hakkımızda', 'Yönetim', 'Faaliyet Alanları', 'Projelerimiz', 'Haberler', 'Kariyer', 'İletişime Geç'],
+          mobile: ['Ana Sayfa', 'Hakkımızda', 'Yönetim', 'Faaliyet Alanları', 'Projelerimiz', 'Haberler', 'Kariyer', 'İletişim']
         }
       };
       const selected = translations[language] || translations.tr;
